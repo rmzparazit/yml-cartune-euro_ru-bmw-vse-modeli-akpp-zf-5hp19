@@ -1,0 +1,63 @@
+{
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc658/": {
+        "fingerprint": "802114fad5489b879f21a844820b6dd8",
+        "raw_data": {
+            "h1_title": "АКПП ZF 5HP19 BMW 3 2002 E46 Convertible M54B30",
+            "brand": "BMW",
+            "price_raw": "71999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/43/0010_43_979.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/43/0010_43_980.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/43/0010_43_981.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/43/0010_43_982.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/43/0010_43_983.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "3",
+                "Кузов": "E46 Convertible",
+                "Двигатель": "M54B30 306S3",
+                "Год": "2002",
+                "Номер по производителю": "24001423932",
+                "Производитель": "BMW",
+                "Кросс-номера": "1423932, 24001423933",
+                "Пробег": "144093 км"
+            },
+            "available": true,
+            "category_name": "АКПП ZF 5HP19",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП ZF 5HP19 для BMW 3 E46 Convertible M54B30, пробег 144093 км",
+            "sales_notes": "Оригинальный пробег 144093 км, аукционный лист, доставка по РФ",
+            "custom_labels": [
+                "Контрактный",
+                "BMW",
+                "АКПП ZF 5HP19",
+                "Б/У"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП ZF 5HP19 BMW 3 2002 E46 Convertible M54B30",
+                    "description": "Контрактная АКПП ZF 5HP19 с пробегом 144093 км. Снята с BMW 3 2002 E46 Convertible M54B30. В наличии в Москве. Гарантия."
+                },
+                {
+                    "title": "АКПП ZF 5HP19 BMW 3 2002 E46 Convertible M54B30",
+                    "description": "Оригинальная АКПП ZF 5HP19 для BMW 3 E46. Пробег 144093 км, аукционный лист. Доставка по РФ."
+                },
+                {
+                    "title": "АКПП ZF 5HP19 BMW 3 2002 E46 Convertible M54B30",
+                    "description": "Контрактная коробка передач ZF 5HP19. Подходит на BMW 3 E46 Convertible M54B30. Цена 71999 руб."
+                },
+                {
+                    "title": "АКПП ZF 5HP19 BMW 3 2002 E46 Convertible M54B30",
+                    "description": "Б/у АКПП ZF 5HP19 в отличном состоянии. Пробег 144093 км. Есть аукционный лист. Звоните!"
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} для {brand} {specs[Модель]} {specs[Кузов]} {specs[Двигатель]}."
+        },
+        "last_seen": "2026-05-04T01:14:20.451594"
+    }
+}
